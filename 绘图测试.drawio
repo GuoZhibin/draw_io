@@ -4,8 +4,8 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="Bi9uQTv0OLEefMUyEWp--1" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="100" y="90" width="120" height="60" as="geometry" />
+        <mxCell id="Bi9uQTv0OLEefMUyEWp--1" value="save_checkpoint" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="120" y="100" width="130" height="40" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
